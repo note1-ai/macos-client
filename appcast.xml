@@ -3,19 +3,19 @@
     <channel>
         <title>note1</title>
         <item>
-            <title>0.13.50</title>
-            <pubDate>Sat, 05 Dec 2026 18:45:21 +0400</pubDate>
-            <sparkle:version>67</sparkle:version>
-            <sparkle:shortVersionString>0.13.50</sparkle:shortVersionString>
+            <title>0.13.51</title>
+            <pubDate>Sat, 05 Dec 2026 19:32:59 +0400</pubDate>
+            <sparkle:version>68</sparkle:version>
+            <sparkle:shortVersionString>0.13.51</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://downloads.note1.ai/macos/releases/0.13.50/note1-0.13.50.dmg" length="36074081" type="application/octet-stream" sparkle:edSignature="ba3II4B1LkQFWPEd4OBYhTGxOUkrzd3Ve4NqNCEK3tvXFxPBSGuUkaA1ri4xdLw3huOpgg1KFs1aHkKcoGCeDA=="/>
+            <enclosure url="https://downloads.note1.ai/macos/releases/0.13.51/note1-0.13.51.dmg" length="36074051" type="application/octet-stream" sparkle:edSignature="JsvqDEpbEXW4s5P7jOG+4XOqslPCIxI/hVFOjCxtErM/4zEEcZ+eGYT/D/bsHd5wYrgUuFQMO+/VbijKwR/XBQ=="/>
             <sparkle:deltas>
-                <enclosure url="https://downloads.note1.ai/macos/releases/0.13.50/note167-66.delta" sparkle:deltaFrom="66" length="1416174" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QXHouL4iNbJY9s711bU820Uh2L+aWtq8DbyOGw9XVAkRfeRj+vdVn9bM/eaUNUq3Rlt6P7SK5sME2MOgl4r8BQ=="/>
-                <enclosure url="https://downloads.note1.ai/macos/releases/0.13.50/note167-65.delta" sparkle:deltaFrom="65" length="2324398" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/GzcR3SpdAah8uByKs19N1YKdfnT0Oy6Z/hoWaoSWMXUCAbkiiyOLnL3bppBEbtKeVyvMZy85xQqXi6JsYfWDg=="/>
-                <enclosure url="https://downloads.note1.ai/macos/releases/0.13.50/note167-64.delta" sparkle:deltaFrom="64" length="2558846" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Trb0HBs7rSLD8f1bDgyV+EeOcOPItL6iCHkqG4QRV8MTLyB+e+sG3v8160uYWWmrR3PSjShzQ3o1cIY/qBCCAg=="/>
-                <enclosure url="https://downloads.note1.ai/macos/releases/0.13.50/note167-63.delta" sparkle:deltaFrom="63" length="6551202" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="P+pHe4OP2l/iEHs6cR/ICkZtlNLKS7oHjcFRJqzxfCZRIq/CLYbrYR9+xFDzPglD+0eaPiiLFJbn5G6pdRhRCQ=="/>
-                <enclosure url="https://downloads.note1.ai/macos/releases/0.13.50/note167-62.delta" sparkle:deltaFrom="62" length="7182874" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="M3ul8t6Gl0TrjMBCdP8Satt2sRiAne+s3aVbyFUlFB43xLhXocfVomgGjzmxeCQONLpPXS29W5yNBxnc1SrNCA=="/>
+                <enclosure url="https://downloads.note1.ai/macos/releases/0.13.51/note168-67.delta" sparkle:deltaFrom="67" length="20678" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="16nAuH61dCY5XpqPWCi6s83KPSJQBVD7dNjOu69DpfHqiTjzJXP0ieiVT8G8im3tZipv3r8V2UADcEO7gEgICA=="/>
+                <enclosure url="https://downloads.note1.ai/macos/releases/0.13.51/note168-66.delta" sparkle:deltaFrom="66" length="1416310" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="P5tsgowRRZI0YKdboK6BNt/O+UuJLza/pGwTBFTWxWt1+gGOXzlbaa0jPkG7F4F174CiD8YO00u5nSxqh0LVCw=="/>
+                <enclosure url="https://downloads.note1.ai/macos/releases/0.13.51/note168-65.delta" sparkle:deltaFrom="65" length="2300506" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="fnFtg3aWPuX88mjoRtD+5Ehiat+F5Q3yGC5RAG/8GUx7LTZMDcOeXXnDFs2R81s7vyPWm6fl6wep+GZKGlT6AQ=="/>
+                <enclosure url="https://downloads.note1.ai/macos/releases/0.13.51/note168-64.delta" sparkle:deltaFrom="64" length="2555714" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="W+C3u9+ivYk8mqG3G+fv3jSN1cXodi43LnDLoP4yoaY3T3NxynGXdmwXdg9N8pjqVf72sTpM5n4k26q0Q4lVDA=="/>
+                <enclosure url="https://downloads.note1.ai/macos/releases/0.13.51/note168-63.delta" sparkle:deltaFrom="63" length="6549890" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4BI5xULGl92HGj2jfsBlBCQfzLmwRUtBzhDptTbn3Mnb5fE0fbniDjhkmlzanC0cIyrrnGFn5YfcjeO7QfV7Bw=="/>
             </sparkle:deltas>
         </item>
     </channel>
